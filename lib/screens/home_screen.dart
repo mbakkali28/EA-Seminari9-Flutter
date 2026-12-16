@@ -29,6 +29,11 @@ class HomeScreen extends StatelessWidget {
             PermissionsScreen(),
           ],
         ),
+        floatingActionButton: FloatingActionButton(
+          onPressed: () => Get.toNamed('/chat'),
+          tooltip: 'Chat',
+          child: const Icon(Icons.chat),
+        ),
         bottomNavigationBar: NavigationBar(
           selectedIndex: c.currentIndex.value,
           backgroundColor: Colors.white,
